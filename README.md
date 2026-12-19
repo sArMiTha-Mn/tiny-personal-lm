@@ -160,3 +160,8 @@ GitHub: https://github.com/sArMiTha-Mn
 ## License
 
 This project is available for educational and experimental purposes.
+
+
+## Project Screenshot
+
+![Personal SLM Screenshot](slm.png)
